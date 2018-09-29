@@ -1,9 +1,8 @@
-*(Last updated: September 27th, 9:09am PST)*  
+*(Last updated: September 29th, 11:12am PST)*  
 
 ### Completed for next version
 
-- Fixed the Meat Stew recipe to correctly use Cooking Wine instead of Cooking Honey.
-- Setting an override value to 0 will now return 0, instead of the current value.
+*(LSC has been recently updated!)*
 
 
 ### High priority
