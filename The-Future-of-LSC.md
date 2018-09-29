@@ -3,3 +3,5 @@ Unfortunately, I’ve decided that I will be discontinuing the development of LS
 So, what happens next? Well, LSC is effectively complete, and reasonably future-proof. If necessary, I will patch out any major bugs or crashes, and occasionally implement important (but minor changes), and I will still be around to answer questions and provide limited support in the LSC Discord. Otherwise, I'm not going to be putting any further time into LSC. That said, anyone is free to take up the project unofficially, and should someone else begin to provide good support for it, I will pass the project to them.
 
 It's been an interesting time working on LSC, and thank you so much for your interest in one of my creations. I hope it will continue to serve you well, and that others will be willing to continue working on it in the future.
+
+*If you're interested in working on LSC, you can get its source code here: https://github.com/Hesterry/LSC_Source*
